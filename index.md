@@ -59,3 +59,16 @@ Googleの広告機能が有効な場合、広告配信、不正防止、利用�
 本ポリシーや情報の取り扱いに関するお問い合わせは、[o.takumi.51@gmail.com](mailto:o.takumi.51@gmail.com) へご連絡ください。
 
 お問い合わせで受け取ったメールアドレスや内容は、回答と関連する対応に必要な範囲で使用し、対応に必要な期間保管します。
+
+
+## Firebase 対応版の利用状況と診断情報
+
+バージョン 1.0（バージョンコード 1）には、この節の Firebase 計測はありません。この節は、今後配布する Firebase 対応版に適用します。
+
+Firebase 対応版では、設定の「利用状況とクラッシュ情報を送信」をオンにすると、アプリの改善のために Google Analytics for Firebase、Firebase Crashlytics、Firebase Performance Monitoring、Firebase Remote Config を使用します。この設定は初期状態ではオフで、広告のプライバシー設定とは別にいつでも変更できます。
+
+計測には、記事を開いた回数、お気に入りに追加した回数、選択したタブの種類、RSS 取得の成否と所要時間、クラッシュ時のスタックトレースやアプリ・端末の診断情報を使用します。アプリが記録する計測イベントには、記事タイトル、記事や配信元の URL、検索語、購読先やお気に入りの内容を含めません。RSS 取得の計測には、固定の処理名と成否のカウンターを使用します。外部サイトへの接続については「配信元や外部サイトとの通信」をご確認ください。
+
+Firebase は、インストール識別子、アプリや端末の情報、通信時の IP アドレスなどを取り扱う場合があります。Remote Config は RSS 取得の計測に関する設定の取得に使用します。Analytics は AdMob と Google 広告に連携しており、収益や広告効果の測定に使われる場合があります。Google 広告とのリンクではパーソナライズ広告を有効にしていません。
+
+[Firebase のプライバシーとセキュリティ](https://firebase.google.com/support/privacy?hl=ja)・[Google のプライバシーポリシー](https://policies.google.com/privacy?hl=ja)
